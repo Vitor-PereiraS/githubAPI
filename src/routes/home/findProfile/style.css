@@ -1,23 +1,29 @@
 .git-section-findProfile {
-    display: flex;
-    flex-direction: column;
-    margin-top: 27px;
-    margin-bottom: 54px;
-    gap: 24px;
-    background-color: var(--git-color-find-card-bg);
-    padding: 54px 31px;
-    border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 27px;
+  margin-bottom: 54px;
+  gap: 24px;
+  background-color: var(--git-color-find-card-bg);
+  padding: 54px 31px;
+  border-radius: 16px;
 }
 
-.git-section-findProfile h1{
-    font-size: 38px;
-    font-weight: 500;
-    color: var(--git-color-font-primary);
-    margin-bottom: 12px;
+.git-section-findProfile h1 {
+  font-size: 38px;
+  font-weight: 500;
+  color: var(--git-color-font-primary);
+  margin-bottom: 12px;
 }
 
 .git-section-findProfile input {
-    padding: 8px 17px;
-    width: 298px;
-    height: 40px;
+  padding: 8px 17px;
+  width: 298px;
+  height: 40px;
+}
+
+@media (max-width: 450px) {
+  .git-section-findProfile input {
+    width: 95%;
+  }
 }

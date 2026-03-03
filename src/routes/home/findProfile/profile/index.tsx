@@ -18,6 +18,7 @@ export default function Profile() {
       })
       .catch((error) => {
         console.log(error.response.data);
+        setUser(undefined);
       });
   }, [params.name]);
 

@@ -4,7 +4,7 @@
     background-color: var(--git-color-card-bg);
     padding: 44px 38px;
     border-radius: 8px;
-     box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 
@@ -15,7 +15,7 @@
 .git-container-info {
     display: flex;
     flex-direction: column;
-    width: 870px;
+    width: 80%;
     background-color: var(--git-color-bg-primary);
     padding: 15px;
     gap: 20px;
@@ -32,6 +32,7 @@
     display: flex;
     flex-direction: column;
     gap: 5px;
+    word-break: break-word;
 }
 
 .git-infos {
@@ -41,4 +42,13 @@
     padding: 8px 10px;
     font-size: 16px;
     color: var(--git-color-font-result);
+}
+
+@media(max-width: 760px){
+    .git-section-Profile {
+        flex-direction: column;
+    }
+    .git-container-info {
+        width: 100%;
+    }
 }
