@@ -1,0 +1,14 @@
+.git-btn {
+
+  padding: 8px 18px;
+  border: none;
+  min-height: 40px;
+  min-width: 101px;
+  border-radius: 4px;
+  background-color: var(--git-color-btn-primary);
+  color: var( --git-color-font-tertiary);
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}

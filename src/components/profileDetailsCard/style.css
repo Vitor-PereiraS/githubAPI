@@ -1,0 +1,44 @@
+.git-section-Profile {
+    display: flex;
+    gap: 29px;
+    background-color: var(--git-color-card-bg);
+    padding: 44px 38px;
+    border-radius: 8px;
+     box-sizing: border-box;
+}
+
+
+.git-section-Profile img{
+    width: 247px;
+}
+
+.git-container-info {
+    display: flex;
+    flex-direction: column;
+    width: 870px;
+    background-color: var(--git-color-bg-primary);
+    padding: 15px;
+    gap: 20px;
+    border: 1px solid var(--git-color-card-border);
+    border-radius: 6px;
+}
+.git-container-info h4{
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--git-color-btn-primary);
+}
+
+.git-info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.git-infos {
+    width: 100%;
+    border: 1px solid var(--git-color-card-border);
+    border-radius: 4px;
+    padding: 8px 10px;
+    font-size: 16px;
+    color: var(--git-color-font-result);
+}

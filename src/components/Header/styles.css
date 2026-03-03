@@ -1,0 +1,17 @@
+.git-header {
+  background-color: var(--git-color-bg-secondary);
+  height: 62px;
+}
+.git-header nav {
+  display: flex;
+  height: 100%;
+  
+  align-items: center;
+}
+
+
+.git-header h1{
+  font-size: 24px;
+  color: var(--git-color-font-tertiary);
+  font-weight: 500;
+}

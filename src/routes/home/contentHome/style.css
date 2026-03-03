@@ -1,0 +1,17 @@
+.git-section-home {
+    display: flex;
+    flex-direction: column;
+    margin-top: 27px;
+    gap: 27px;
+}
+
+.git-section-home h1{
+    font-size: 48px;
+    color: var(--git-color-font-primary);
+    margin-bottom: 5px;
+}
+
+.git-section-home h2{
+    font-size: 24px;
+    color: var(--git-color-font-secondary);
+}
